@@ -22,6 +22,7 @@ Route::get('index/{locale}', [App\Http\Controllers\Admin\DashBoardController::cl
 Route::get('/', [\App\Http\Controllers\Frontend\HomeController::class, 'index'])->name('frontend.home');
 Route::get('/contact', [\App\Http\Controllers\Frontend\ContactController::class, 'index'])->name('frontend.contact');
 Route::post('/enquiry', [\App\Http\Controllers\Frontend\ContactController::class, 'enquiryForm'])->name('frontend.enquiry');
+Route::get('/financial-reports', [\App\Http\Controllers\Frontend\InvestorController::class, 'financialReports'])->name('frontend.financial-reports');
 
 Route::group(['middleware' => 'auth'], function () {
 
